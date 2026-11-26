@@ -1,22 +1,6 @@
-<!--
-  ADIB | OT / ICS CYBERSECURITY
-  Motorsport-inspired GitHub profile README
--->
-
 <div align="center">
-
-# ADIB
-### OT / ICS CYBERSECURITY
-
-**SECURING THE SYSTEMS THAT KEEP INDUSTRY MOVING.**
-
-[![Focus](https://img.shields.io/badge/FOCUS-OT%20%2F%20ICS-E10600?style=for-the-badge)](https://github.com/adibamsyars)
-[![Sector](https://img.shields.io/badge/SECTOR-ENERGY-111111?style=for-the-badge)](https://github.com/adibamsyars)
-[![Status](https://img.shields.io/badge/STATUS-BUILDING%20THE%20GRID-555555?style=for-the-badge)](https://github.com/adibamsyars)
-
+  <img src="assets/adib-ot-banner.svg" alt="ADIB — OT / ICS Cybersecurity" width="100%" />
 </div>
-
----
 
 ## 01 / DRIVER PROFILE
 
